@@ -1,0 +1,6 @@
+{
+  "name": "MimicSpace",
+  "description": "Imitate any installed phone app inside a customizable cosmic space where you can freely add, remove, or redesign features and icons inside and out.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,16 @@
-<div align="center">
+# MimicSpace
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Application ID:** `com.aistudio.mimicspace.kvnqzx`  
+**Namespace:** `com.example`
 
-  <h1>Built with AI Studio</h2>
+## Building Locally or via GitHub Actions
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Before building locally after cloning from GitHub, decode the debug keystore once:
+   ```bash
+   base64 -d debug.keystore.base64 > debug.keystore
+   ```
+2. Build and run unit tests:
+   ```bash
+   ./gradlew :app:testDebugUnitTest :app:assembleDebug
+   ```
+3. Pushing to `main` / `master` automatically triggers `.github/workflows/android-build.yml` to run all Robolectric tests and build `mimicspace-debug-apk` as a downloadable artifact.
